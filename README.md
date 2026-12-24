@@ -1,6 +1,3 @@
-# BL4S-2027-FLASH
-Simulating and testing the light-flash timing of EJ-212 plastic detectors at CERN.
-
 # Same Dose, Different Light?
 
 We propose investigating whether the light yield per unit absorbed dose of an EJ-212 plastic scintillator changes with the temporal structure of an electron beam at CERN CLEAR.
